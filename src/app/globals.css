@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  font-feature-settings: "ss01", "cv11";
+}
+
+@media print {
+  @page { margin: 16mm; }
+  body { background: white; color: #0F172A; }
+  a { text-decoration: none; color: inherit; }
+  section, header { break-inside: avoid; }
+  .print\:hidden { display: none !important; }
+}

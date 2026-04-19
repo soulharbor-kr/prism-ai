@@ -1,0 +1,57 @@
+{
+  "version": "prism-ai-ko-draft-v0",
+  "source": "PRISM-AI 6차원 AI 리터러시 문항 초안 2026-04-19. 파일럿 검증 전.",
+  "likertScale": 5,
+  "scaleLabels": ["전혀 그렇지 않다", "그렇지 않다", "보통이다", "그렇다", "매우 그렇다"],
+  "domains": {
+    "U": "AI 이해도 (Understanding)",
+    "P": "프롬프팅 역량 (Prompting)",
+    "V": "비판적 검증 (Verification)",
+    "E": "윤리·책임 사용 (Ethics)",
+    "X": "실전 적용 경험 (eXperience)",
+    "L": "학습 의지 (Learning)"
+  },
+  "items": [
+    { "code": "AI_U1", "domain": "U", "facet": "mechanism",   "reverse": false, "text": "나는 AI가 확률 기반으로 다음 단어를 예측해 문장을 만든다는 점을 이해하고 있다." },
+    { "code": "AI_U2", "domain": "U", "facet": "hallucination","reverse": false, "text": "나는 AI가 때때로 사실처럼 보이는 틀린 정보를 만들어낸다는 것을 안다." },
+    { "code": "AI_U3", "domain": "U", "facet": "cutoff",      "reverse": true,  "text": "AI는 언제나 인터넷의 최신 정보를 실시간으로 반영해 답해 준다고 생각한다." },
+    { "code": "AI_U4", "domain": "U", "facet": "bias",        "reverse": false, "text": "AI 학습 데이터에는 편향이 섞여 있고, 그것이 결과에 영향을 줄 수 있다는 것을 안다." },
+    { "code": "AI_U5", "domain": "U", "facet": "types",       "reverse": false, "text": "언어 AI, 이미지 생성 AI, 전통적 기계학습이 서로 다른 방식으로 작동한다는 것을 이해한다." },
+    { "code": "AI_U6", "domain": "U", "facet": "context",     "reverse": false, "text": "AI에게 한 번에 넣을 수 있는 정보량(문맥창)에는 한계가 있다는 것을 안다." },
+
+    { "code": "AI_P1", "domain": "P", "facet": "context",     "reverse": false, "text": "AI에게 요청할 때 배경·목적·제약 조건을 함께 적어 준다." },
+    { "code": "AI_P2", "domain": "P", "facet": "format",      "reverse": false, "text": "원하는 결과의 형식(길이·구조·예시)을 구체적으로 지시한다." },
+    { "code": "AI_P3", "domain": "P", "facet": "oneshot",     "reverse": true,  "text": "한 문장만 짧게 던져 놓고 결과가 좋길 기대하는 편이다." },
+    { "code": "AI_P4", "domain": "P", "facet": "decompose",   "reverse": false, "text": "복잡한 작업은 여러 단계로 나누거나 여러 번에 걸쳐 요청한다." },
+    { "code": "AI_P5", "domain": "P", "facet": "iterate",     "reverse": false, "text": "원하는 답이 나오지 않으면 프롬프트를 다듬어 다시 시도한다." },
+    { "code": "AI_P6", "domain": "P", "facet": "fewshot",     "reverse": false, "text": "필요할 때는 예시를 직접 보여 줘 원하는 스타일을 전달한다." },
+
+    { "code": "AI_V1", "domain": "V", "facet": "crosscheck",  "reverse": false, "text": "AI가 알려 준 사실이나 수치는 다른 출처로 한 번 더 확인한다." },
+    { "code": "AI_V2", "domain": "V", "facet": "runcode",     "reverse": false, "text": "AI가 생성한 코드는 직접 실행하거나 검토한 뒤에 사용한다." },
+    { "code": "AI_V3", "domain": "V", "facet": "blindtrust",  "reverse": true,  "text": "AI 결과가 그럴듯해 보이면 따로 검증하지 않고 그대로 쓴다." },
+    { "code": "AI_V4", "domain": "V", "facet": "unexpected",  "reverse": false, "text": "AI 답변이 내 예상과 크게 다를 때는 바로 믿기보다 근거를 확인한다." },
+    { "code": "AI_V5", "domain": "V", "facet": "sources",     "reverse": false, "text": "AI가 제시한 출처(링크·논문·통계)가 실제로 존재하는지 확인한다." },
+    { "code": "AI_V6", "domain": "V", "facet": "confidence",  "reverse": true,  "text": "AI 답변의 어조가 자신 있을수록 내용도 정확할 거라고 믿는다." },
+
+    { "code": "AI_E1", "domain": "E", "facet": "privacy",     "reverse": false, "text": "민감한 개인정보나 기밀은 AI에 입력하지 않도록 신중하게 다룬다." },
+    { "code": "AI_E2", "domain": "E", "facet": "disclosure",  "reverse": false, "text": "AI로 만든 결과물은 맥락에 맞게 AI 사용 사실을 밝힌다." },
+    { "code": "AI_E3", "domain": "E", "facet": "copyright",   "reverse": false, "text": "저작권이 있는 자료를 AI에 입력·재생성시킬 때의 위험을 인식하고 있다." },
+    { "code": "AI_E4", "domain": "E", "facet": "deception",   "reverse": false, "text": "AI를 타인을 오해하게 하거나 속이는 용도로는 쓰지 않는다." },
+    { "code": "AI_E5", "domain": "E", "facet": "biasaware",   "reverse": false, "text": "AI 결과가 특정 집단에 편향될 가능성을 염두에 두고 살핀다." },
+    { "code": "AI_E6", "domain": "E", "facet": "ignore",      "reverse": true,  "text": "AI 답변이 법적·윤리적으로 문제될 가능성은 거의 생각하지 않는다." },
+
+    { "code": "AI_X1", "domain": "X", "facet": "regular",     "reverse": false, "text": "나는 실제 일이나 공부에 AI를 정기적으로 활용하고 있다." },
+    { "code": "AI_X2", "domain": "X", "facet": "impact",      "reverse": false, "text": "AI 사용으로 내 작업 속도나 품질이 눈에 띄게 좋아진 경험이 있다." },
+    { "code": "AI_X3", "domain": "X", "facet": "workflow",    "reverse": false, "text": "AI를 내 일상 워크플로의 한 단계로 자연스럽게 통합해 두었다." },
+    { "code": "AI_X4", "domain": "X", "facet": "tried",       "reverse": true,  "text": "AI는 아직 구경만 해 봤고 실제 업무에 써 본 적은 거의 없다." },
+    { "code": "AI_X5", "domain": "X", "facet": "share",       "reverse": false, "text": "주변 사람들과 AI 활용 경험을 공유하거나 함께 써 본 적이 있다." },
+    { "code": "AI_X6", "domain": "X", "facet": "choice",      "reverse": false, "text": "상황에 따라 어떤 AI 도구를 쓰는 게 맞는지 스스로 고를 수 있다." },
+
+    { "code": "AI_L1", "domain": "L", "facet": "curiosity",   "reverse": false, "text": "새로 나오는 AI 도구나 기능을 호기심을 가지고 시도해 본다." },
+    { "code": "AI_L2", "domain": "L", "facet": "news",        "reverse": false, "text": "AI 관련 뉴스와 업데이트를 꾸준히 챙겨 본다." },
+    { "code": "AI_L3", "domain": "L", "facet": "giveup",      "reverse": true,  "text": "AI는 너무 빠르게 바뀌어서 따라가기를 포기했다." },
+    { "code": "AI_L4", "domain": "L", "facet": "invest",      "reverse": false, "text": "AI 활용법을 배우는 데 시간을 일부러 투자한다." },
+    { "code": "AI_L5", "domain": "L", "facet": "docs",        "reverse": false, "text": "잘 모르는 기능이 있으면 문서나 튜토리얼을 찾아 읽는 편이다." },
+    { "code": "AI_L6", "domain": "L", "facet": "laggard",     "reverse": true,  "text": "새 AI 기능은 남들이 쓰는 게 확인된 다음에야 써 본다." }
+  ]
+}
